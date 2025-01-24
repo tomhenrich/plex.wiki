@@ -1,1 +1,0 @@
-This page will outline how to copy a Blu-ray or DVD to the computer using MakeMKV.
