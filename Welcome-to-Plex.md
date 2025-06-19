@@ -11,7 +11,7 @@ Three quick steps:
 1. From the invitation email you received, click the link to **create a Plex account** on the official Plex website.
 2. **Install the Plex app** on [your streaming device of choice](https://www.plex.tv/apps-devices/) and sign in.
 3. Set up your app:
-   1. **[Update the quality settings](Guides/QualitySettings.md)** in your app. (The default settings are very low quality.)
+   1. **[Update the quality settings](Updating-Quality-Settings)** in your app. (The default settings are very low quality.)
    2. **[Save my content to your navigation](https://support.plex.tv/articles/customizing-the-apps/#toc-0)** and remove their default streaming garbage.
       * This looks a little different on each device, but generally: open the navigation, select "More", find whatever I've shared with you (you'll see my server `Scylla`), and pin them for quick access.
 
@@ -38,7 +38,7 @@ Plex is organized into **Libraries** that contain either Movies or TV Shows. You
 Once you decide on something to watch, **just click Play**. You can change your settings at any time — enable subtitles, adjust streaming quality, or change audio tracks (if available).
 
 > [!TIP]
-> **Subtitles:** You can [update your account settings](Guides/AccountSettings.md) to enable subtitles without having to select them every time you start watching.
+> **Subtitles:** You can [update your account settings](Updating-Account-Settings) to enable subtitles without having to select them every time you start watching.
 
 > [!NOTE]
 > If you ever see ads, you're watching something from Plex's own service. You will _never_ see ads while watching anything from my server.
@@ -46,7 +46,7 @@ Once you decide on something to watch, **just click Play**. You can change your 
 -----
 
 ## Helpful Links
-* **If you're curious**, you can check out [how Plex streaming works](Guides/HowItWorks.md) and why updating the quality settings matters
+* **If you're curious**, you can check out [how Plex streaming works](How-It-Works) and why updating the quality settings matters
 * [Mediaclients.wiki](https://mediaclients.wiki/en/Plex) has a bunch of useful info and guides
 * [Plexplainers](https://web.archive.org/web/20250317201942/http://plxplainers.xyz/) is a good resource with screenshots from various app platforms (archived on Wayback Machine as the original has disappeared)
 
