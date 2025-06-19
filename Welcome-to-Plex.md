@@ -1,5 +1,3 @@
-# Welcome to Plex
-
 [Plex](https://www.plex.tv/) is a company that makes software letting you host media files and stream that content to devices. Think of it like Netflix, but run by an individual from their own home.
 
 1. [Getting Started](#getting-started): get logged in and update some basic settings
