@@ -18,4 +18,4 @@ It's important to update the quality settings in your Plex app(s) to make sure y
    * "Allow Direct Play": `On`
    * "Allow Direct Stream": `On`
 
-These may have different names depending on the platform — anywhere it asks for quality levels, set them to `Maximum` or `Original`.
+These may have different names depending on the platform — anywhere it asks for quality levels, set them to `Original` if available or `Maximum` otherwise.
