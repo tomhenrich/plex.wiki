@@ -2,7 +2,7 @@ You can log into your Plex account on the web to update various settings. I reco
 
 ## Privacy and Email Subscriptions
 
-Ethan Sholly has put together a good resource for checking Plex's various privacy-related settings, including marketing email preferences, ad partner data usage, playback data, and more: [Optimal Plex Settings for Privacy-Conscious Users](https://selfh.st/plex-privacy-settings/)  
+Ethan Sholly has put together a good resource for checking Plex's various privacy-related settings, including marketing email preferences, ad partner data usage, playback data, and more: [Optimal Plex Settings for Privacy-Conscious Users](https://selfh.st/post/plex-privacy-settings/)  
 
 > [!TIP]
 > In case the original article is unavailable, it is archived on [Wayback Machine](https://web.archive.org/web/20250530171740/https://selfh.st/post/plex-privacy-settings/)
