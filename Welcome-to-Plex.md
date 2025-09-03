@@ -8,7 +8,8 @@
 
 Three quick steps:
 
-1. From the invitation email you received, click the link to **create a Plex account** on the official Plex website.
+1. From the invitation email you received, click the link to **create a Plex account** on the official Plex website (or sign into your existing Plex account if you have one).
+    * Creating an account automatically signs you up for their newsletter, but you can unsubscribe via [plex.tv/email-preferences](https://www.plex.tv/email-preferences/)
 2. **Install the Plex app** on [your streaming device of choice](https://www.plex.tv/apps-devices/) and sign in.
 3. Set up your app:
    1. **[Update the quality settings](Updating-Quality-Settings)** in your app. (The default settings are very low quality.)
