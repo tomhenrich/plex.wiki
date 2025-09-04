@@ -41,6 +41,8 @@ Plex is organized into **Libraries** that contain either Movies or TV Shows. You
 
 Once you decide on something to watch, **just click Play**. You can change your settings at any time — enable subtitles, adjust streaming quality, or change audio tracks (if available).
 
+Remember, as with any streaming service, **Plex uses your internet.** If you have a data cap on your internet service, be mindful of how much you watch (from any service). If you have unlimited data, go nuts.
+
 > [!TIP]
 > **Subtitles:** You can [update your account settings](Updating-Account-Settings) to enable subtitles without having to select them every time you start watching.
 
