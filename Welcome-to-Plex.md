@@ -4,7 +4,7 @@
 
 1. From the invitation email, click the link to **create an account** on the official Plex website (or sign into your existing account if you have one).
 2. **Install the Plex app** on [your streaming device of choice](https://www.plex.tv/apps-devices/) and sign in.
-3. **[Update the quality settings](Updating-Quality-Settings)** in your app. (The default settings are very low quality.)
+3. **[Update some settings](Updating-Quality-Settings)** in your app to make sure you’re getting a good quality stream. (The default settings are very low.)
 4. **[Save my content to your navigation](https://support.plex.tv/articles/customizing-the-apps/#toc-0)** and remove their default streaming garbage.
    * This looks a little different on each device, but generally: open the navigation, select "More", find whatever I've shared with you and pin that content for quick access.
 
