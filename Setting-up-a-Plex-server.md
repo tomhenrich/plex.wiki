@@ -4,8 +4,8 @@ This is intended to be a (relatively) simplified guide to setting up a Plex serv
 
 ### Hardware
 
-At a minimum, you need a computer to run Plex (this will be called the Server) and hard drives to store your media files.  
-I strongly recommend having everything on an [Uninterruptible Power Supply](https://www.google.com/search?safe=active&udm=28&q=ups) (UPS) to protect them against sudden power failures.
+At a minimum, you need a **computer** to run Plex (this will be called the Server) and **hard drives** to store your media files.  
+I *strongly* recommend having everything on an [Uninterruptible Power Supply](https://www.google.com/search?safe=active&udm=28&q=ups) (UPS) to protect them against sudden power failures.
 
 #### Computer
 
@@ -22,3 +22,13 @@ You will need somewhere to keep whatever media files you want Plex to organize. 
 
 An easy way to start is a single external hard drive connected via USB to your server. People with larger libraries often upgrade to Network Attached Storage (NAS) or Desktop Attached Storage (DAS) options which consolidate multiple drives into a single enclosure.
 
+### Software
+
+#### Required:
+* [Plex Media Server](https://www.plex.tv/media-server-downloads/)
+* Some way of getting media files on your computer
+  * For copying DVDs/Blu-rays, I recommend [MakeMKV](https://www.makemkv.com) – free "while in beta" (which has been the case for years) or a ~$60 lifetime license
+  * Other methods of *cough cough* acquiring media are not covered in this guide
+
+#### Recommended:
+* [MKVToolNixGUI](https://mkvtoolnix.download/downloads.html) lets you edit metadata for MKV files and control which audio and subtitle tracks are included in the file
