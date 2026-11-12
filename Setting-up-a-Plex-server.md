@@ -4,7 +4,8 @@ This is intended to be a (relatively) simplified guide to setting up a Plex serv
 
 ### Hardware
 
-At a minimum, you need a computer to run the Plex software (this will be called the Server) and hard drives to store your media files.
+At a minimum, you need a computer to run the Plex software (this will be called the Server) and hard drives to store your media files.  
+I also recommend having these both on an [Uninterruptible Power Supply](https://www.google.com/search?safe=active&udm=28&q=ups) (UPS) to protect them against power failures.
 
 #### Computer
 
