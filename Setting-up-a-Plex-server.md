@@ -18,17 +18,17 @@ Most people run Plex on some kind of low-power mini PC like a Beelink (N100 or N
 
 #### Storage
 
-You will need somewhere to keep whatever media files you want Plex to organize. What you use will depend on how much content you expect to have (how many files), what quality you want to store it at (how big are the files), and your budget (how rich are you). You can always upgrade this over time.
+You need somewhere to keep whatever media files you want Plex to organize. What you use will depend on how much content you expect to have (how many files), what quality you want to store it at (how big are the files), and your budget. You can always upgrade this over time.
 
 An easy way to start is a single external hard drive connected via USB to your server. People with larger libraries often upgrade to Network Attached Storage (NAS) or Desktop Attached Storage (DAS) options which consolidate multiple drives into a single enclosure.
 
 ### Software
 
-#### Required:
+#### Required
 * [Plex Media Server](https://www.plex.tv/media-server-downloads/)
 * Some way of getting media files on your computer
   * For copying DVDs/Blu-rays, I recommend [MakeMKV](https://www.makemkv.com) – free "while in beta" (which has been the case for years) or a ~$60 lifetime license
-  * Other methods of *cough cough* acquiring media are not covered in this guide
+  * Other methods of */cough cough/* acquiring media are not covered in this guide
 
-#### Recommended:
+#### Recommended
 * [MKVToolNixGUI](https://mkvtoolnix.download/downloads.html) lets you edit metadata for MKV files and control which audio and subtitle tracks are included in the file
