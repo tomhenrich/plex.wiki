@@ -4,8 +4,8 @@ This is intended to be a (relatively) simplified guide to setting up a Plex serv
 
 ### Hardware
 
-At a minimum, you need a computer to run the Plex software (this will be called the Server) and hard drives to store your media files.  
-I also recommend having these both on an [Uninterruptible Power Supply](https://www.google.com/search?safe=active&udm=28&q=ups) (UPS) to protect them against power failures.
+At a minimum, you need a computer to run Plex (this will be called the Server) and hard drives to store your media files.  
+I strongly recommend having everything on an [Uninterruptible Power Supply](https://www.google.com/search?safe=active&udm=28&q=ups) (UPS) to protect them against sudden power failures.
 
 #### Computer
 
@@ -16,4 +16,9 @@ Technically Plex can run on a cheap Raspberry Pi, as long as every single file y
 
 Most people run Plex on some kind of low-power mini PC like a Beelink (N100 or N150) or a "small form factor" PC like an HP EliteDesk Mini.
 
+#### Storage
+
+You will need somewhere to keep whatever media files you want Plex to organize. What you use will depend on how much content you expect to have (how many files), what quality you want to store it at (how big are the files), and your budget (how rich are you). You can always upgrade this over time.
+
+An easy way to start is a single external hard drive connected via USB to your server. People with larger libraries often upgrade to Network Attached Storage (NAS) or Desktop Attached Storage (DAS) options which consolidate multiple drives into a single enclosure.
 
